@@ -1,418 +1,60 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<title>NIKE PRODUCTS PAGE-piyushSoni</title>
-	<meta charset="utf-8">  
-	<link href='https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css' rel='stylesheet'>
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link rel="stylesheet" type="text/css" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turnaround | Walk around it first</title>
+<meta name="description" content="A running shoe page where one shoe turns as you scroll and shows its side, heel, top and sole.">
+<link rel="icon" href="img/coral.webp">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-       
-	<!-- TOP NAV -->
-	<div class="navbar">
-		<a href="#" class="logo">
-			NIKE
-		</a>
-		<div class="navbar-right menu">
-			<a href="#" class="active">New releases</a>
-			<a href="#">Men</a>
-			<a href="#">Women</a>
-			<a href="#">Kids</a>
-			<a href="#">About</a>
-			<a href="#">Contacts</a>
-		</div>
-		<div class="navbar-right">
-			<a href="#" class="cart">
-				<i class="bx bx-cart-alt"></i>
-				<span class="badge">2</span>
-			</a>
-		</div>
-		<div class="hamburger" id="hamburger">
-			<span></span>
-			<span></span>
-			<span></span>
-		</div>
-	</div>
-	<!-- END TOP NAV -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Turnaround</a>
+  <nav aria-label="Main"><a href="#make">All sides</a><a href="#menu">Shoes</a><a href="#about">How it feels</a><a href="#find">Trying on</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="sun" aria-hidden="true"></div>
+  <h1><span><i>Walk around</i></span> <span><i>it first</i></span></h1>
+  <div class="prod"><img src="img/coral.webp" alt="A coral running shoe with a thick white sole" width="1400" height="592"></div>
+  <div class="say"><p>Four running shoes, shown from every side. No surprises when the box arrives.</p><a class="btn" href="#menu">See the shoes</a></div>
+</div></section>
 
-	<!-- MAIN -->
-	<div id="slider" class="slider">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><div class="table"><i class="disc"></i><div class="views"><img src="img/side.webp" alt="" width="864" height="864"><img src="img/back.webp" alt="" width="864" height="864"><img src="img/top.webp" alt="" width="1000" height="1000"><img src="img/sole.webp" alt="" width="864" height="864"></div><b id="deg">0°</b></div></div>
+  <div><h2>All sides</h2><ol id="steps">
+    <li><h3>The side</h3><p>Here everybody looks good.</p></li>
+    <li><h3>The heel</h3><p>What the others will see, if things go well.</p></li>
+    <li><h3>From above</h3><p>What you will see, for forty kilometres.</p></li>
+    <li><h3>Underneath</h3><p>Thin at the front, grippy in the middle, black all over.</p></li>
+  </ol></div>
+</div></div></section>
 
-		<!-- SLIDE 1 -->
-		<div class="row fullheight slide">
-			<div class="col-6 fullheight">
-				<!-- PRODUCT INFO -->
-				<div class="product-info">
-					<div class="info-wrapper">
-						<div class="product-price left-to-right">
-							<span>$</span>230
-						</div>
-						<div class="product-name left-to-right">
-							<h2>
-								Nike ZoomX Vaporfly NEXT%
-							</h2>
-						</div>
-						<div class="product-size left-to-right">
-							<h3>SIZE</h3>
-							<div class="size-wrapper">
-								<div>35</div>
-								<div>36</div>
-								<div class="active">37</div>
-								<div>38</div>
-								<div>39</div>
-								<div>40</div>
-							</div>
-						</div>
-						<div class="product-color left-to-right">
-							<h3>COLORS</h3>
-							<div class="color-wrapper">
-								<div class="active">
-									<div class="bg-red"></div>
-								</div>
-								<div class="">
-									<div class="bg-blue"></div>
-								</div>
-								<div class="">
-									<div class="bg-white"></div>
-								</div>
-							</div>
-						</div>
-						<div class="product-description left-to-right">
-							<p>
-								The Nike ZoomX Vaporfly NEXT% clears your path to record-breaking speed with a lighter design and faster feel than before. With more cushioning underfoot and reduced weight up top, the result is unprecedented energy return and comfort
-							</p>
-						</div>
-						<div class="button left-to-right">
-							<button>
-								Add to cart
-							</button>
-						</div>
-					</div>
-				</div>
-				<!-- END PRODUCT INFO -->
-			</div>
-			<div class="col-6 fullheight img-col" style="background-image: linear-gradient(to top right, #e19e95, #fd835c)">
-				<!-- PRODUCT IMAGE -->
-				<div class="product-img">
-					<div class="img-wrapper right-to-left">
-						<div class="bounce">
-							<img src="assets/zoomx-vaporfly-next-running-shoe-4Q5jfG.png" alt="placeholder+image">
-						</div>
-					</div>
-				</div>
-				<!-- END PRODUCT IMAGE -->
-				<!-- PRODUCT MORE IMAGES -->
-				<div class="more-images">
-					<div class="more-images-item bottom-up">
-						<img src="assets/zoomx-vaporfly-next-running-shoe-4Q5jfG-1.jpg" alt="placeholder+image">
-					</div>
-					<div class="more-images-item bottom-up">
-						<img src="assets/zoomx-vaporfly-next-running-shoe-4Q5jfG (1).jpg" alt="placeholder+image">
-					</div>
-					<div class="more-images-item bottom-up">
-						<img src="assets/zoomx-vaporfly-next-running-shoe-4Q5jfG (3).jpg" alt="placeholder+image">
-					</div>
-					<div class="more-images-item bottom-up">
-						<img src="assets/zoomx-vaporfly-next-running-shoe-4Q5jfG (4).jpg" alt="placeholder+image">
-					</div>
-				</div>
-				<!-- ENDPRODUCT MORE IMAGES -->
-			</div>
-		</div>
-		<!-- END SLIDE 1 -->
-   
-		<!-- SLIDE 2 -->
-		<div class="row fullheight slide">
-			<div class="col-6 fullheight">
-				<!-- PRODUCT INFO -->
-				<div class="product-info">
-					<div class="info-wrapper">
-						<div class="product-price left-to-right">
-							<span>$</span>230
-						</div>
-						<div class="product-name left-to-right">
-							<h2>
-								Nike Zoom Fly 3
-							</h2>
-						</div>
-						<div class="product-size left-to-right">
-							<h3>SIZE</h3>
-							<div class="size-wrapper">
-								<div>35</div>
-								<div>36</div>
-								<div class="active">37</div>
-								<div>38</div>
-								<div>39</div>
-								<div>40</div>
-							</div>
-						</div>
-						<div class="product-color left-to-right">
-							<h3>COLORS</h3>
-							<div class="color-wrapper">
-								<div class="active">
-									<div class="bg-red"></div>
-								</div>
-								<div class="">
-									<div class="bg-blue"></div>
-								</div>
-								<div class="">
-									<div class="bg-white"></div>
-								</div>
-							</div>
-						</div>
-						<div class="product-description left-to-right">
-							<p>
-								The Nike ZoomX Vaporfly NEXT% clears your path to record-breaking speed with a lighter design and faster feel than before. With more cushioning underfoot and reduced weight up top, the result is unprecedented energy return and comfort
-					(dev-by-PiyushSOni)		</p>
-						</div>
-						<div class="button left-to-right">
-							<button>
-								Add to cart
-							</button>
-						</div>
-					</div>
-				</div>
-				<!-- END PRODUCT INFO -->
-			</div>
-			<div class="col-6 fullheight img-col" style="background-image: linear-gradient(to top right, #6b6d68, #629f2a)">
-				<!-- PRODUCT IMAGE -->
-				<div class="product-img">
-					<div class="img-wrapper right-to-left">
-						<div class="bounce">
-							<img src="assets/zoom-fly-3-mens-running-shoe-XhzpPH.png" alt="placeholder+image">
-						</div>
-					</div>
-				</div>
-				<!-- END PRODUCT IMAGE -->
-				<!-- PRODUCT MORE IMAGES -->
-				<div class="more-images">
-					<div class="more-images-item bottom-up">
-						<img src="assets/zoom-fly-3-mens-running-shoe-XhzpPH.jpg" alt="placeholder+image">
-					</div>
-					<div class="more-images-item bottom-up">
-						<img src="assets/zoom-fly-3-mens-running-shoe-XhzpPH (1).jpg" alt="placeholder+image">
-					</div>
-					<div class="more-images-item bottom-up">
-						<img src="assets/zoom-fly-3-mens-running-shoe-XhzpPH (2).jpg" alt="placeholder+image">
-					</div>
-					<div class="more-images-item bottom-up">
-						<img src="assets/zoom-fly-3-mens-running-shoe-XhzpPH (3).jpg" alt="placeholder+image">
-					</div>
-				</div>
-				<!-- ENDPRODUCT MORE IMAGES -->
-			</div>
-		</div>
-		<!-- END SLIDE 2 -->
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Shoes</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-		<!-- SLIDE 3 -->
-		<div class="row fullheight slide">
-			<div class="col-6 fullheight">
-				<!-- PRODUCT INFO -->
-				<div class="product-info">
-					<div class="info-wrapper">
-						<div class="product-price left-to-right">
-							<span>$</span>230
-						</div>
-						<div class="product-name left-to-right">
-							<h2>
-								Nike Air Max Alpha TR 3
-							</h2>
-						</div>
-						<!-- </div> sizing -->
-						<div class="product-size left-to-right">
-							<h3>SIZE</h3>
-							<div class="size-wrapper">
-								<div>35</div>
-								<div>36</div>
-								<div class="active">37</div>
-								<div>38</div>
-								<div>39</div>
-								<div>40</div>
-							</div>
-						</div>
-						<div class="product-color left-to-right">
-							<h3>COLORS</h3>
-							<div class="color-wrapper">
-								<div class="active">
-									<div class="bg-red"></div>
-								</div>
-								<div class="">
-									<div class="bg-blue"></div>
-								</div>
-								<div class="">
-									<div class="bg-white"></div>
-								</div>
-							</div>
-						</div>
-						<div class="product-description left-to-right">
-							<p>
-								The Nike ZoomX Vaporfly NEXT% clears your path to record-breaking speed with a lighter design and faster feel than before. With more cushioning underfoot and reduced weight up top, the result is unprecedented energy return and comfort
-							</p>
-						</div>
-						<div class="button left-to-right">
-							<button>
-								Add to cart
-							</button>
-						</div>
-					</div>
-				</div>
-				<!-- END PRODUCT INFO -->
-			</div>
-			<div class="col-6 fullheight img-col" style="background-image: linear-gradient(to top right, #cdcbd3, #171617)">
-				<!-- PRODUCT IMAGE -->
-				<div class="product-img">
-					<div class="img-wrapper right-to-left">
-						<div class="bounce">
-							<img src="assets/air-max-alpha-tr-3-mens-training-shoe-0C1CV7.png" alt="placeholder+image">
-						</div>
-					</div>
-				</div>
-				<!-- END PRODUCT IMAGE -->
-				<!-- PRODUCT MORE IMAGES -->
-				<div class="more-images">
-					<div class="more-images-item bottom-up">
-						<img src="assets/air-max-alpha-tr-3-mens-training-shoe-0C1CV7.jpg" alt="placeholder+image">
-					</div>
-					<div class="more-images-item bottom-up">
-						<img src="assets/air-max-alpha-tr-3-mens-training-shoe-0C1CV7 (1).jpg" alt="placeholder+image">
-					</div>
-					<div class="more-images-item bottom-up">
-						<img src="assets/air-max-alpha-tr-3-mens-training-shoe-0C1CV7 (2).jpg" alt="placeholder+image">
-					</div>
-					<div class="more-images-item bottom-up">
-						<img src="assets/air-max-alpha-tr-3-mens-training-shoe-0C1CV7 (3).jpg" alt="placeholder+image">
-					</div>
-				</div>
-				<!-- ENDPRODUCT MORE IMAGES -->
-			</div>
-		</div>
-		<!-- END SLIDE 3 -->
-
-		<!-- SLIDE 4 -->
-		<div class="row fullheight slide">
-			<div class="col-6 fullheight">
-				<!-- PRODUCT INFO -->
-				<div class="product-info">
-					<div class="info-wrapper">
-						<div class="product-price left-to-right">
-							<span>$</span>230
-						</div>
-						<div class="product-name left-to-right">
-							<h2>
-								Nike Air Zoom SuperRep
-							</h2>
-						</div>
-						<div class="product-size left-to-right">
-							<h3>SIZE</h3>
-							<div class="size-wrapper">
-								<div>35</div>
-								<div>36</div>
-								<div class="active">37</div>
-								<div>38</div>
-								<div>39</div>
-								<div>40</div>
-							</div>
-						</div>
-						<div class="product-color left-to-right">
-							<h3>COLORS</h3>
-							<div class="color-wrapper">
-								<div class="active">
-									<div class="bg-red"></div>
-								</div>
-								<div class="">
-									<div class="bg-blue"></div>
-								</div>
-								<div class="">
-									<div class="bg-white"></div>
-								</div>
-							</div>
-						</div>
-						<div class="product-description left-to-right">
-							<p>
-								The Nike ZoomX Vaporfly NEXT% clears your path to record-breaking speed with a lighter design and faster feel than before. With more cushioning underfoot and reduced weight up top, the result is unprecedented energy return and comfort
-							</p>
-						</div>
-						<div class="button left-to-right">
-							<button>
-								Add to cart
-							</button>
-						</div>
-					</div>
-				</div>
-				<!-- END PRODUCT INFO -->
-			</div>
-			<div class="col-6 fullheight img-col" style="background-image: linear-gradient(to top right, #32519a, #4967af)">
-				<!-- PRODUCT IMAGE -->
-				<div class="product-img">
-					<div class="img-wrapper right-to-left">
-						<div class="bounce">
-							<img src="assets/air-zoom-superrep-mens-hiit-class-shoe-ZWLnJW (1).png" alt="placeholder+image">
-						</div>
-					</div>
-				</div>
-				<!-- END PRODUCT IMAGE -->
-				<!-- PRODUCT MORE IMAGES -->
-				<div class="more-images">
-					<div class="more-images-item bottom-up">
-						<img src="assets/air-zoom-superrep-mens-hiit-class-shoe-ZWLnJW.jpg" alt="placeholder+image">
-					</div>
-					<div class="more-images-item bottom-up">
-						<img src="assets/air-zoom-superrep-mens-hiit-class-shoe-ZWLnJW (4).jpg" alt="placeholder+image">
-					</div>
-					<div class="more-images-item bottom-up">
-						<img src="assets/air-zoom-superrep-mens-hiit-class-shoe-ZWLnJW (3).jpg" alt="placeholder+image">
-					</div>
-					<div class="more-images-item bottom-up">
-						<img src="assets/air-zoom-superrep-mens-hiit-class-shoe-ZWLnJW (2).jpg" alt="placeholder+image">
-					</div>
-				</div>
-				<!-- ENDPRODUCT MORE IMAGES -->
-			</div>
-		</div>
-		<!-- END SLIDE 4 -->
-
-		<!-- SLIDE CONTROL -->
-		<div id="slide-control" class="slide-control">
-			<div class="slide-control-item">
-				<img src="assets/zoomx-vaporfly-next-running-shoe-4Q5jfG.png" alt="placeholder+image">
-			</div>
-			<div class="slide-control-item">
-				<img src="assets/zoom-fly-3-mens-running-shoe-XhzpPH.png" alt="placeholder+image">
-			</div>
-			<div class="slide-control-item">
-				<img src="assets/air-max-alpha-tr-3-mens-training-shoe-0C1CV7.png" alt="placeholder+image">
-			</div>
-			<div class="slide-control-item">
-				<img src="assets/air-zoom-superrep-mens-hiit-class-shoe-ZWLnJW (1).png" alt="placeholder+image">
-			</div>
-		</div>
-		<!-- END SLIDE CONTROL -->
-	</div>
-	<!-- END MAIN -->
-
-	<!-- MODAL -->
-	<div id="modal" class="modal">
-		<span id="modal-close" class="close">&times;</span>
-		<img id="modal-content" class="modal-content">
-		<div class="more-images">
-			<div class="more-images-item">
-				<img class="img-preview">
-			</div>
-			<div class="more-images-item">
-				<img class="img-preview">
-			</div>
-			<div class="more-images-item">
-				<img class="img-preview">
-			</div>
-			<div class="more-images-item">
-				<img class="img-preview">
-			</div>
-		</div>
-	</div>
-	<!-- END MODAL -->
-
-	<script type="text/javascript" src="index.js"></script>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">It wants to go</h2><p class="rise">The thick sole gives back what you put in. The first two steps feel strange, the third one does not.</p><p class="rise">After five hundred kilometres it has earned a quiet life as a gardening shoe.</p></div>
+  <div class="pic2 rise"><img src="img/ltop.webp" alt="Two lime running shoes from above" width="864" height="864" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/pair.webp" alt="Two coral running shoes next to each other" width="1000" height="1000" loading="lazy"></div>
+  <div><h2 class="rise">Try them at home</h2><p class="rise">Walk around the kitchen for thirty days. Turn them over, bend them, ask the dog. Then decide.</p><p class="rise"><a class="btn" href="#menu">Choose a pair</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(33vw,528px)"><span style="--i:0">T</span><span style="--i:1">u</span><span style="--i:2">r</span><span style="--i:3">n</span></p><div class="wrap foot"><p>Now look behind you.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
 </body>
 </html>
-<!-- dev by piyushSOni -->
